@@ -1,9 +1,9 @@
 # example-host-application
 
-[![version](https://img.shields.io/github/v/release/flowscripter/example-host-application?sort=semver)](https://github.com/flowscripter/example-host-application/releases)
-[![build](https://img.shields.io/github/actions/workflow/status/flowscripter/example-host-application/release-bun-executable.yml)](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml)
-[![coverage](https://codecov.io/gh/flowscripter/example-host-application/branch/main/graph/badge.svg?token=EMFT2938ZF)](https://codecov.io/gh/flowscripter/example-host-application)
-[![license: MIT](https://img.shields.io/github/license/flowscripter/example-host-application)](https://github.com/flowscripter/example-host-application/blob/main/LICENSE)
+[![version](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/version.svg)](https://github.com/flowscripter/example-host-application/releases)
+[![build](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml/badge.svg?branch=main)](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml)
+[![coverage](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/coverage.svg)](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml?query=branch%3Amain)
+[![license](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/license.svg)](https://github.com/flowscripter/example-host-application/blob/main/LICENSE)
 
 > Example host application executable for the
 > [dynamic-plugin-framework](https://github.com/flowscripter/dynamic-plugin-framework)
