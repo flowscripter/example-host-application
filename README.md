@@ -1,8 +1,8 @@
 # example-host-application
 
 [![version](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/version.svg)](https://github.com/flowscripter/example-host-application/releases)
-[![build](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml/badge.svg?branch=main)](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml)
-[![coverage](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/coverage.svg)](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml?query=branch%3Amain)
+[![build](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml/badge.svg?branch=main)](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml?query=branch%3Amain+is%3Asuccess)
+[![coverage](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/coverage.svg)](https://github.com/flowscripter/example-host-application/blob/badges/coverage.md)
 [![license](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/license.svg)](https://github.com/flowscripter/example-host-application/blob/main/LICENSE)
 
 > Example host application for
