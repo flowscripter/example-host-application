@@ -5,7 +5,7 @@
 [![coverage](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/coverage.svg)](https://github.com/flowscripter/example-host-application/actions/workflows/release-bun-executable.yml?query=branch%3Amain)
 [![license](https://raw.githubusercontent.com/flowscripter/example-host-application/badges/license.svg)](https://github.com/flowscripter/example-host-application/blob/main/LICENSE)
 
-> Example host application executable for the
+> Example host application for
 > [dynamic-plugin-framework](https://github.com/flowscripter/dynamic-plugin-framework)
 
 ## Binary Executable Usage

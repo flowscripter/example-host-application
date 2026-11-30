@@ -1,7 +1,7 @@
 {
   "name": "@flowscripter/example-host-application",
   "version": "1.2.52",
-  "description": "Example host application for the https://github.com/flowscripter/dynamic-plugin-framework",
+  "description": "Example host application for dynamic-plugin-framework",
   "keywords": [
     "bun",
     "cli",
