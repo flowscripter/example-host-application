@@ -1,6 +1,6 @@
 {
   "name": "@flowscripter/example-host-application",
-  "version": "1.2.58",
+  "version": "1.2.59",
   "description": "Example host application for dynamic-plugin-framework",
   "keywords": [
     "bun",
