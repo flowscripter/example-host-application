@@ -1,4 +1,7 @@
-import { EXTENSION_POINT_1, type ExtensionPoint1 } from "@flowscripter/example-plugin-api";
+import {
+  EXTENSION_POINT_1,
+  type ExtensionPoint1,
+} from "@flowscripter/example-plugin-api";
 import {
   DefaultPluginManager,
   type ExtensionInfo,
@@ -20,13 +23,16 @@ export async function exampleHostApplication(): Promise<void> {
 
   const pluginManager = new DefaultPluginManager([pluginRepository]);
 
-  console.info(`Registering extensions for ${EXTENSION_POINT_1} extension point`);
+  console.info(
+    `Registering extensions for ${EXTENSION_POINT_1} extension point`,
+  );
 
   await pluginManager.registerExtensions(EXTENSION_POINT_1);
 
   console.info("Registered extensions:");
 
-  const extensionInfos = await pluginManager.getRegisteredExtensions(EXTENSION_POINT_1);
+  const extensionInfos =
+    await pluginManager.getRegisteredExtensions(EXTENSION_POINT_1);
 
   extensionInfos.forEach((extensionInfo: ExtensionInfo) => {
     let extensionInfoString = `extensionHandle: ${extensionInfo.extensionHandle}\n`;
