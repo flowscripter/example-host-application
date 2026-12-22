@@ -21,9 +21,14 @@ bun run index.ts
 # Compile binary
 bun build index.ts --compile --outfile /tmp/example-host-application
 
-# Lint and format
-bunx oxfmt
-bunx oxlint index.ts src/ tests/
+# Format
+bun fmt
+
+# Format check
+bun fmt --check
+
+# Lint (warnings fail the check)
+bun lint --max-warnings=0 index.ts src/ tests/
 ```
 
 ## Architecture
